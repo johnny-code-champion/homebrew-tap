@@ -1,5 +1,5 @@
 class Doorman < Formula
-  desc "Office occupancy for a small office"
+  desc "Terminal occupancy check for Adam Bellevue's office"
   homepage "https://github.com/johnny-code-champion/doorman"
   version "1.0.4"
 
