@@ -1,7 +1,7 @@
 # homebrew-tap
 
 Homebrew formulae for [doorman](https://github.com/johnny-code-champion/doorman) —
-office occupancy for my office in London.
+Adam Bellevue's terminal occupancy check for his office in London.
 
 ```sh
 brew install johnny-code-champion/tap/doorman
